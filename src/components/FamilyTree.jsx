@@ -11,6 +11,7 @@ import {
   getDescendantCount,
   unions as allUnions,
 } from "../data/familyData";
+import { SUGGESTIONS_ON } from "../lib/config.js";
 import "./FamilyTree.css";
 
 /**
@@ -56,6 +57,7 @@ function FamilyTree() {
   const [isPanning, setIsPanning] = useState(false);
   const panStart = useRef({ x: 0, y: 0 });
   const [hoveredNode, setHoveredNode] = useState(null);
+  const [pickMode, setPickMode] = useState(false);
 
   // Collapse state — start fully expanded so users can find themselves
   const [collapsedIds, setCollapsedIds] = useState(() => new Set());
@@ -275,6 +277,11 @@ function FamilyTree() {
 
   // Node click/tap handler
   const handleNodeClick = (personId) => {
+    if (pickMode) {
+      // Picking who a suggestion is about: go straight to the form.
+      navigate(`/person/${personId}/suggest`);
+      return;
+    }
     if (isTouchDevice.current) {
       // Mobile: first tap highlights ancestry, second tap navigates
       if (tappedNode === personId) {
@@ -590,6 +597,20 @@ function FamilyTree() {
           </button>
         )}
       </div>
+
+      {SUGGESTIONS_ON && (
+        <div className="suggest-bar">
+          <button
+            className={`search-toggle suggest-toggle ${pickMode ? "active" : ""}`}
+            onClick={() => setPickMode(!pickMode)}
+          >
+            {pickMode ? "Cancel" : "Suggest a change"}
+          </button>
+          {pickMode && (
+            <div className="suggest-pick-hint">Click the person your suggestion is about, or the parent of someone to add.</div>
+          )}
+        </div>
+      )}
 
       {/* Zoom Controls */}
       <div className="zoom-controls">
