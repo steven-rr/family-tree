@@ -305,3 +305,11 @@
     font-size: 32px;
   }
 }
+
+.person-card-avatar img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}

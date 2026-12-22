@@ -9,7 +9,9 @@ import {
   getSiblings,
   getUnionsForPerson,
 } from "../data/familyData";
+import { SUGGESTIONS_ON } from "../lib/config.js";
 import "./PersonProfile.css";
+import "./Suggestions.css";
 
 function PersonProfile() {
   const { personId } = useParams();
@@ -63,6 +65,16 @@ function PersonProfile() {
               <span className="meta-item meta-muted">Dates unknown</span>
             )}
           </div>
+          {SUGGESTIONS_ON && (
+            <div className="profile-suggest">
+              <button className="btn" onClick={() => navigate(`/person/${personId}/suggest`)}>
+                Suggest a change
+              </button>
+              <button className="btn" onClick={() => navigate(`/person/${personId}/suggest?type=new_person`)}>
+                Add a relative
+              </button>
+            </div>
+          )}
         </div>
       </div>
 
@@ -223,7 +235,7 @@ function PersonCard({ personId, onClick, small = false }) {
       onClick={onClick}
     >
       <span className="person-card-avatar">
-        {isMale ? "👤" : "👩"}
+        {person.photo ? <img src={person.photo} alt="" /> : isMale ? "👤" : "👩"}
       </span>
       <span className="person-card-name">{getFullName(personId)}</span>
       <span className="person-card-arrow">→</span>
