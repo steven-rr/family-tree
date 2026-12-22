@@ -874,22 +874,6 @@
   color: #fff;
 }
 
-.suggest-toggle.active {
-  background: var(--bg-card);
-  border-color: var(--border-light);
-  color: var(--text-primary);
-}
-
-.suggest-pick-hint {
-  background: var(--bg-card);
-  border: 1px solid var(--accent-blue);
-  border-radius: var(--radius-md);
-  color: var(--text-primary);
-  font-size: 13px;
-  padding: 8px 12px;
-  text-align: right;
-}
-
 @media (max-width: 768px) {
   .tree-hint {
     display: none;

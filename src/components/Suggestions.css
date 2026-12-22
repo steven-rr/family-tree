@@ -1,171 +1,91 @@
-/* Suggest-a-change form and review page */
-.suggest-page,
-.review-page {
-  min-height: calc(100vh - 60px);
-  background: var(--bg-primary);
-  padding: 32px 16px 64px;
+/* "Send a correction" pop-up. Large text and buttons on purpose:
+   many relatives using it are older and on phones or tablets. */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(5, 7, 12, 0.72);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px 12px;
+  overflow-y: auto;
 }
 
-.suggest-form,
-.suggest-done,
-.review-page > * {
-  max-width: 760px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.suggest-form h1,
-.suggest-done h1,
-.review-page h1 {
-  font-size: 1.6rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0 0 6px;
-  line-height: 1.2;
-}
-
-.suggest-lead,
-.muted {
-  color: var(--text-secondary);
-  margin: 0 0 20px;
-}
-
-.suggest-form fieldset {
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
+.dialog {
+  width: 100%;
+  max-width: 560px;
   background: var(--bg-secondary);
-  padding: 16px;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  padding: 24px;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.dialog h2 {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.dialog-lead {
+  color: var(--text-secondary);
   margin: 0 0 18px;
 }
 
-.suggest-form legend {
-  padding: 0 6px;
-  color: var(--text-primary);
-  font-weight: 600;
+.dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.suggest-form label {
+.dialog label {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  color: var(--text-secondary);
-  font-size: 0.9rem;
+  font-weight: 500;
 }
 
-.suggest-form label.wide {
-  margin: 0 0 16px;
-}
-
-.suggest-form fieldset label.wide {
-  margin: 14px 0 0;
-}
-
-.field-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
-  gap: 14px;
-}
-
-.suggest-form input,
-.suggest-form select,
-.suggest-form textarea,
-.review-actions input,
-.code-row input {
+.dialog input,
+.dialog textarea {
   width: 100%;
   font: inherit;
-  font-size: 16px;
+  font-size: 18px;
   color: var(--text-primary);
   background: var(--bg-card);
   border: 1px solid var(--border-light);
-  border-radius: var(--radius-sm);
-  padding: 10px 12px;
-  min-height: 44px;
+  border-radius: 8px;
+  padding: 12px 14px;
+  min-height: 52px;
 }
 
-.suggest-form textarea {
+.dialog textarea {
   resize: vertical;
+  line-height: 1.45;
 }
 
-.suggest-form input:focus,
-.suggest-form select:focus,
-.suggest-form textarea:focus,
-.review-actions input:focus,
-.code-row input:focus {
-  outline: 2px solid var(--accent-blue);
+.dialog input::placeholder,
+.dialog textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.dialog input:focus,
+.dialog textarea:focus {
+  outline: 3px solid var(--accent-blue);
   outline-offset: 1px;
 }
 
-.suggest-form input[type="file"] {
-  padding: 8px;
-}
-
-.suggest-form label.radio {
-  flex-direction: row;
-  align-items: center;
-  gap: 10px;
-  color: var(--text-primary);
-  font-size: 1rem;
-  min-height: 44px;
-}
-
-.suggest-form label.radio input {
-  width: 20px;
-  min-height: 20px;
-  height: 20px;
-}
-
-.relation-row {
+.dialog-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 24px;
-  margin-bottom: 14px;
+  gap: 12px;
 }
 
-.kind-picker,
-.review-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 18px;
-}
-
-.kind-chip {
-  min-height: 40px;
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: 1px solid var(--border-light);
-  background: var(--bg-card);
+.dialog-sent p {
   color: var(--text-secondary);
-  font: inherit;
-  font-size: 0.95rem;
-  cursor: pointer;
-}
-
-.kind-chip.active {
-  background: var(--accent-blue);
-  border-color: var(--accent-blue);
-  color: #fff;
-}
-
-.hint {
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  margin: 10px 0 0;
-}
-
-.photo-preview {
-  display: block;
-  max-width: 100%;
-  max-height: 320px;
-  border-radius: var(--radius-md);
-  margin-top: 12px;
-}
-
-.suggest-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 8px;
+  margin: 8px 0 20px;
 }
 
 .btn {
@@ -199,219 +119,22 @@
   background: var(--accent-blue-dim);
 }
 
-.btn-danger {
-  color: var(--accent-rose);
-}
-
-.btn-quiet {
-  display: block;
-  margin-top: 28px;
-  background: none;
-  border-color: transparent;
-  color: var(--text-muted);
-  padding-left: 0;
-}
-
 .form-error {
   color: #ff8f8f;
   background: rgba(255, 100, 100, 0.08);
   border: 1px solid rgba(255, 100, 100, 0.25);
   border-radius: var(--radius-sm);
   padding: 10px 12px;
-}
-
-.form-ok {
-  color: var(--accent-green);
-}
-
-.suggest-done {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 28px 24px;
-}
-
-.suggest-done p {
-  color: var(--text-secondary);
-}
-
-/* Review page */
-.review-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-
-.review-head .muted {
   margin: 0;
 }
 
-.review-head .review-tabs {
-  margin: 0;
+
+.btn-big {
+  min-height: 52px;
+  padding: 12px 26px;
+  font-size: 18px;
 }
 
-.review-signin {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 28px 24px;
-  color: var(--text-secondary);
-}
-
-.review-empty {
-  color: var(--text-secondary);
-  background: var(--bg-secondary);
-  border: 1px dashed var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 24px;
-  text-align: center;
-}
-
-.review-list {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.review-card {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 18px;
-}
-
-.review-card-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
-
-.review-person {
-  color: var(--text-primary);
-  font-weight: 600;
-  font-size: 1.1rem;
-  text-decoration: none;
-}
-
-.review-person:hover {
-  text-decoration: underline;
-}
-
-.kind-tag,
-.status-tag {
-  font-size: 0.8rem;
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: var(--bg-card);
-  color: var(--text-secondary);
-}
-
-.kind-tag {
-  color: var(--accent-gold);
-}
-
-.status-tag {
-  margin-left: auto;
-}
-
-.status-accepted .status-tag {
-  color: var(--accent-green);
-}
-
-.status-rejected .status-tag {
-  color: var(--accent-rose);
-}
-
-.review-from {
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  margin: 8px 0 12px;
-}
-
-.diff-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-  margin-bottom: 8px;
-}
-
-.diff-table th,
-.diff-table td {
-  text-align: left;
-  padding: 8px 10px;
-  border-bottom: 1px solid var(--border-color);
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-
-.diff-table thead th {
-  color: var(--text-muted);
-  font-weight: 500;
-  font-size: 0.8rem;
-}
-
-.diff-table tbody th {
-  color: var(--text-secondary);
-  font-weight: 500;
-  width: 26%;
-}
-
-.diff-old {
-  color: var(--text-muted);
-}
-
-.diff-new {
-  color: var(--accent-green);
-}
-
-.review-note {
-  color: var(--text-primary);
-  margin: 8px 0 0;
-}
-
-.review-note span {
-  color: var(--text-muted);
-}
-
-.review-actions {
-  margin-top: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.review-result {
-  margin-top: 14px;
-  color: var(--accent-green);
-}
-
-.code-box {
-  margin-top: 32px;
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 18px;
-}
-
-.code-box h2 {
-  font-size: 1.1rem;
-  color: var(--text-primary);
-  margin: 0 0 6px;
-}
-
-.code-row {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.code-row input {
-  flex: 1 1 220px;
-}
 
 /* Profile buttons and preview banner */
 .profile-suggest {
@@ -436,8 +159,3 @@
   font-weight: 600;
 }
 
-@media (max-width: 600px) {
-  .diff-table tbody th {
-    width: 32%;
-  }
-}

@@ -1,8 +1,7 @@
 /**
  * Family Data Model
  *
- * The tree itself lives in two JSON files so that accepted suggestions can
- * be written back to them automatically:
+ * The tree itself lives in two JSON files:
  *   - people.json: one entry per person, keyed by id
  *   - unions.json: marriages/partnerships, each with partner1, partner2 and children
  *
@@ -16,14 +15,9 @@
 
 import peopleData from "./people.json";
 import unionsData from "./unions.json";
-import { loadPreviewTree } from "../lib/previewStore.js";
 
-// In the click-through preview, changes accepted on the review page are kept
-// in this browser only and layered on top of the real data.
-const previewTree = loadPreviewTree();
-
-export const people = previewTree ? previewTree.people : peopleData;
-export const unions = previewTree ? previewTree.unions : unionsData;
+export const people = peopleData;
+export const unions = unionsData;
 
 // === HELPER FUNCTIONS ===
 

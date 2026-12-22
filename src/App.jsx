@@ -1,11 +1,7 @@
-import { useEffect } from "react";
-import { Routes, Route, useNavigate, useLocation, Link } from "react-router-dom";
+import { Routes, Route, useNavigate, useLocation } from "react-router-dom";
 import FamilyTree from "./components/FamilyTree.jsx";
 import PersonProfile from "./components/PersonProfile.jsx";
-import SuggestChange from "./components/SuggestChange.jsx";
-import ReviewPage from "./components/ReviewPage.jsx";
-import { IS_PREVIEW, PREVIEW_CODE, SUGGESTIONS_ON } from "./lib/config.js";
-import { finishSignIn } from "./lib/api.js";
+import { IS_PREVIEW, OWNER_NAME } from "./lib/config.js";
 import "./App.css";
 
 function App() {
@@ -13,17 +9,11 @@ function App() {
   const location = useLocation();
   const isProfile = location.pathname !== "/";
 
-  // Coming back from Google sign-in: go to the page that started it.
-  useEffect(() => {
-    finishSignIn().then((route) => route && navigate(route));
-  }, [navigate]);
-
   return (
     <div className="app">
       {IS_PREVIEW && (
         <div className="preview-banner">
-          Preview only: suggestions stay in this browser and nobody else sees them. The family code is
-          &ldquo;{PREVIEW_CODE}&rdquo;. <Link to="/review">Open the review page</Link>
+          Preview only: notes you send here go nowhere. On the real site they go to {OWNER_NAME}&rsquo;s email.
         </div>
       )}
       <header className="app-header">
@@ -63,12 +53,6 @@ function App() {
         <Routes>
           <Route path="/" element={<FamilyTree />} />
           <Route path="/person/:personId" element={<PersonProfile />} />
-          {SUGGESTIONS_ON && (
-            <>
-              <Route path="/person/:personId/suggest" element={<SuggestChange />} />
-              <Route path="/review" element={<ReviewPage />} />
-            </>
-          )}
         </Routes>
       </main>
     </div>

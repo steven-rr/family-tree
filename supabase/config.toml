@@ -1,7 +1,0 @@
-# Only the settings this project needs. Relatives send suggestions without
-# signing in, so submit-suggestion accepts calls without a user session.
-[functions.submit-suggestion]
-verify_jwt = false
-
-[functions.review-suggestion]
-verify_jwt = false   # it checks the approver's session itself

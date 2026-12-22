@@ -1,19 +1,19 @@
 /**
- * Where suggestions go.
+ * The "Send a correction" form emails its messages through Web3Forms
+ * (web3forms.com, free up to 250 messages a month).
  *
- * - Live site with Supabase set up: VITE_SUPABASE_URL and
- *   VITE_SUPABASE_PUBLISHABLE_KEY are set at build time (see the deploy
- *   workflow), and suggestions go to the real review queue.
- * - Click-through preview: built with `npm run build:preview`, which sets
- *   VITE_PREVIEW=1. Everything is kept in the viewer's own browser.
- * - Neither: the suggestion buttons stay hidden, so the site looks as before.
+ * - Live site: VITE_WEB3FORMS_KEY is set at build time from a repository
+ *   variable (see the deploy workflow). Messages go to the email address
+ *   the key was created with.
+ * - Click-through preview: `npm run build:preview` sets VITE_PREVIEW=1.
+ *   Nothing is sent.
+ * - Neither: the buttons stay hidden, so the site looks as before.
  */
 const env = (import.meta && import.meta.env) || {};
 
-export const SUPABASE_URL = env.VITE_SUPABASE_URL || "";
-export const SUPABASE_KEY = env.VITE_SUPABASE_PUBLISHABLE_KEY || "";
+export const WEB3FORMS_KEY = env.VITE_WEB3FORMS_KEY || "";
 export const IS_PREVIEW = env.VITE_PREVIEW === "1";
-export const SUGGESTIONS_ON = IS_PREVIEW || Boolean(SUPABASE_URL && SUPABASE_KEY);
+export const SUGGESTIONS_ON = IS_PREVIEW || Boolean(WEB3FORMS_KEY);
 
-/** The family code that works in the preview only. */
-export const PREVIEW_CODE = "preview";
+/** Who the messages go to, as relatives know him. */
+export const OWNER_NAME = "Steven";

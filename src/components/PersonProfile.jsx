@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   getPerson,
@@ -9,7 +10,8 @@ import {
   getSiblings,
   getUnionsForPerson,
 } from "../data/familyData";
-import { SUGGESTIONS_ON } from "../lib/config.js";
+import { SUGGESTIONS_ON, OWNER_NAME } from "../lib/config.js";
+import SuggestDialog from "./SuggestDialog.jsx";
 import "./PersonProfile.css";
 import "./Suggestions.css";
 
@@ -17,6 +19,7 @@ function PersonProfile() {
   const { personId } = useParams();
   const navigate = useNavigate();
   const person = getPerson(personId);
+  const [suggesting, setSuggesting] = useState(false);
 
   if (!person) {
     return (
@@ -38,6 +41,7 @@ function PersonProfile() {
 
   return (
     <div className="profile-page">
+      {suggesting && <SuggestDialog personId={personId} onClose={() => setSuggesting(false)} />}
       {/* Hero Section */}
       <div className={`profile-hero ${isMale ? "male" : "female"}`}>
         <div className="profile-hero-bg"></div>
@@ -67,11 +71,8 @@ function PersonProfile() {
           </div>
           {SUGGESTIONS_ON && (
             <div className="profile-suggest">
-              <button className="btn" onClick={() => navigate(`/person/${personId}/suggest`)}>
-                Suggest a change
-              </button>
-              <button className="btn" onClick={() => navigate(`/person/${personId}/suggest?type=new_person`)}>
-                Add a relative
+              <button className="btn btn-primary btn-big" onClick={() => setSuggesting(true)}>
+                Send {OWNER_NAME} a correction
               </button>
             </div>
           )}
