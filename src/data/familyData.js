@@ -9,12 +9,17 @@
  *   - middleName: middle name
  *   - nickname: common nickname shown in quotes
  *   - birthYear / deathYear
- *   - bio: short biography
+ *   - bio: short biography, in English
+ *   - bioEs: the same biography in Spanish (if missing, the English one shows)
  *   - photo: path or URL, or null
+ *
+ * Names are shown as stored in both languages. Only the "Unknown" placeholder
+ * first name is put into Spanish, which is why the name helpers take `lang`.
  */
 
 import peopleData from "./people.json";
 import unionsData from "./unions.json";
+import { DEFAULT_LANGUAGE, firstNameFor, unknownName } from "../i18n/language.js";
 
 export const people = peopleData;
 export const unions = unionsData;
@@ -27,32 +32,40 @@ export function getPerson(id) {
 }
 
 /** Get full name (includes middle name if present) */
-export function getFullName(personId) {
+export function getFullName(personId, lang = DEFAULT_LANGUAGE) {
   const p = people[personId];
-  if (!p) return "Unknown";
-  let name = p.firstName;
+  if (!p) return unknownName(lang);
+  let name = firstNameFor(p, lang);
   if (p.middleName) name += ` ${p.middleName}`;
   if (p.lastName) name += ` ${p.lastName}`;
   return name.trim();
 }
 
 /** Get display name (first name with nickname in parentheses + last name) */
-export function getDisplayName(personId) {
+export function getDisplayName(personId, lang = DEFAULT_LANGUAGE) {
   const p = people[personId];
-  if (!p) return "Unknown";
-  let name = p.firstName;
+  if (!p) return unknownName(lang);
+  let name = firstNameFor(p, lang);
   if (p.nickname) name += ` "${p.nickname}"`;
   if (p.lastName) name += ` ${p.lastName}`;
   return name.trim();
 }
 
 /** Get short name (nickname or first name + last name) */
-export function getShortName(personId) {
+export function getShortName(personId, lang = DEFAULT_LANGUAGE) {
   const p = people[personId];
-  if (!p) return "Unknown";
-  const first = p.nickname || p.firstName;
+  if (!p) return unknownName(lang);
+  const first = p.nickname || firstNameFor(p, lang);
   if (p.lastName) return `${first} ${p.lastName}`;
   return first;
+}
+
+/** Get the short biography in the given language (English if there's no Spanish one yet) */
+export function getBio(personId, lang = DEFAULT_LANGUAGE) {
+  const p = people[personId];
+  if (!p) return "";
+  if (lang === "es" && p.bioEs) return p.bioEs;
+  return p.bio || "";
 }
 
 /** Get all unions a person is part of */
