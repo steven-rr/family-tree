@@ -2,7 +2,6 @@ import { useState, useRef, useCallback, useEffect, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { computeLayout, NODE_WIDTH, NODE_HEIGHT } from "../data/treeLayout";
 import {
-  getFullName,
   getDisplayName,
   getChildren,
   getParents,
@@ -12,6 +11,8 @@ import {
   unions as allUnions,
 } from "../data/familyData";
 import { SUGGESTIONS_ON, OWNER_NAME } from "../lib/config.js";
+import { useLanguage } from "../i18n/LanguageContext.js";
+import { firstNameFor, searchKey } from "../i18n/language.js";
 import SuggestDialog from "./SuggestDialog.jsx";
 import "./FamilyTree.css";
 
@@ -50,6 +51,7 @@ function getPathUnionIds(pathIds, allUnions) {
 
 function FamilyTree() {
   const navigate = useNavigate();
+  const { lang, t } = useLanguage();
   const svgRef = useRef(null);
   const containerRef = useRef(null);
 
@@ -114,13 +116,16 @@ function FamilyTree() {
   // Search results
   const searchResults = useMemo(() => {
     if (!searchQuery.trim()) return [];
-    const q = searchQuery.toLowerCase();
+    // Accents don't matter: typing "José" finds "Jose", and the other way round.
+    const q = searchKey(searchQuery.trim());
     return getAllPeople()
       .filter((p) =>
-        `${p.firstName} ${p.lastName} ${p.nickname || ""} ${p.middleName || ""}`.toLowerCase().includes(q)
+        searchKey(
+          `${p.firstName} ${p.lastName} ${p.nickname || ""} ${p.middleName || ""} ${firstNameFor(p, lang)}`
+        ).includes(q)
       )
       .slice(0, 8);
-  }, [searchQuery]);
+  }, [searchQuery, lang]);
 
   // Center the tree on mount
   useEffect(() => {
@@ -518,7 +523,7 @@ function FamilyTree() {
       {/* Mobile ancestry hint */}
       {tappedNode && (
         <div className="ancestry-hint">
-          Tap again to view profile &middot; Tap elsewhere to dismiss
+          {t("tree.tapHint")}
         </div>
       )}
 
@@ -534,7 +539,7 @@ function FamilyTree() {
               ref={searchInputRef}
               type="text"
               className="search-input"
-              placeholder="Search for a person..."
+              placeholder={t("tree.searchPlaceholder")}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               onKeyDown={(e) => {
@@ -563,13 +568,13 @@ function FamilyTree() {
                   >
                     <span className={`result-dot ${p.gender}`}></span>
                     <span className="result-name">
-                      {p.firstName}{p.nickname ? ` "${p.nickname}"` : ""} {p.lastName}
+                      {getDisplayName(p.id, lang)}
                     </span>
                     <span className={`result-branch branch-${branches[p.id] || "unknown"}`}>
                       {branches[p.id] === "teotista" ? "Teotista" :
                        branches[p.id] === "osorio" ? "Osorio" :
-                       branches[p.id] === "both" ? "Both" :
-                       branches[p.id] === "root" ? "Root" : ""}
+                       branches[p.id] === "both" ? t("tree.branchBoth") :
+                       branches[p.id] === "root" ? t("tree.branchRoot") : ""}
                     </span>
                   </button>
                 ))}
@@ -577,7 +582,7 @@ function FamilyTree() {
             )}
             {searchQuery.trim() && searchResults.length === 0 && (
               <div className="search-dropdown">
-                <div className="search-no-results">No results found</div>
+                <div className="search-no-results">{t("tree.noResults")}</div>
               </div>
             )}
           </div>
@@ -590,7 +595,7 @@ function FamilyTree() {
               <circle cx="11" cy="11" r="8" />
               <path d="M21 21l-4.35-4.35" />
             </svg>
-            Search
+            {t("tree.search")}
           </button>
         )}
       </div>
@@ -598,39 +603,39 @@ function FamilyTree() {
       {SUGGESTIONS_ON && (
         <div className="suggest-bar">
           <button className="search-toggle suggest-toggle" onClick={() => setSuggesting(true)}>
-            Send {OWNER_NAME} a correction
+            {t("tree.sendCorrection", { owner: OWNER_NAME })}
           </button>
         </div>
       )}
 
       {/* Zoom Controls */}
       <div className="zoom-controls">
-        <button onClick={zoomIn} title="Zoom In">
+        <button onClick={zoomIn} title={t("tree.zoomIn")}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="8" />
             <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
           </svg>
         </button>
-        <button onClick={zoomOut} title="Zoom Out">
+        <button onClick={zoomOut} title={t("tree.zoomOut")}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="8" />
             <path d="M21 21l-4.35-4.35M8 11h6" />
           </svg>
         </button>
-        <button onClick={resetView} title="Reset View">
+        <button onClick={resetView} title={t("tree.resetView")}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
             <path d="M3 3v5h5" />
           </svg>
         </button>
         <div className="zoom-divider"></div>
-        <button onClick={expandAll} title="Expand All">
+        <button onClick={expandAll} title={t("tree.expandAll")}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M7 10l5 5 5-5" />
             <path d="M7 5l5 5 5-5" />
           </svg>
         </button>
-        <button onClick={collapseAll} title="Collapse All">
+        <button onClick={collapseAll} title={t("tree.collapseAll")}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M7 14l5-5 5 5" />
             <path d="M7 19l5-5 5 5" />
@@ -659,16 +664,16 @@ function FamilyTree() {
       {/* Legend */}
       <div className="tree-legend">
         <div className="legend-section">
-          <div className="legend-title">Gender</div>
+          <div className="legend-title">{t("tree.legendGender")}</div>
           <div className="legend-item">
-            <span className="legend-dot legend-male"></span> Male
+            <span className="legend-dot legend-male"></span> {t("tree.legendMale")}
           </div>
           <div className="legend-item">
-            <span className="legend-dot legend-female"></span> Female
+            <span className="legend-dot legend-female"></span> {t("tree.legendFemale")}
           </div>
         </div>
         <div className="legend-section">
-          <div className="legend-title">Branch</div>
+          <div className="legend-title">{t("tree.legendBranch")}</div>
           <div className="legend-item">
             <span className="legend-bar bar-teotista"></span> Teotista
           </div>
@@ -676,20 +681,20 @@ function FamilyTree() {
             <span className="legend-bar bar-osorio"></span> Osorio
           </div>
           <div className="legend-item">
-            <span className="legend-bar bar-both"></span> Both
+            <span className="legend-bar bar-both"></span> {t("tree.branchBoth")}
           </div>
         </div>
         <div className="legend-section">
-          <div className="legend-title">Interaction</div>
+          <div className="legend-title">{t("tree.legendInteraction")}</div>
           <div className="legend-item">
-            <span className="legend-line legend-hover-line"></span> Hover = ancestry
+            <span className="legend-line legend-hover-line"></span> {t("tree.legendHover")}
           </div>
         </div>
       </div>
 
       {/* Hint */}
       <div className="tree-hint">
-        Scroll to zoom &middot; Shift+Scroll to pan sideways &middot; Drag to pan &middot; Hover to trace ancestry &middot; Click to view profile &middot; Ctrl+F to search
+        {t("tree.hint")}
       </div>
 
       <svg
@@ -809,7 +814,7 @@ function FamilyTree() {
             const isOnPath = isPathActive && ancestryPath.has(realId);
             const isTarget = ancestryTarget === realId;
             const dimmed = isPathActive && !isOnPath;
-            const fullName = getDisplayName(realId);
+            const fullName = getDisplayName(realId, lang);
             const nameParts = fullName.split(" ");
             const branch = branches[realId] || "unknown";
             const isCollapsed = collapsedIds.has(realId);

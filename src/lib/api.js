@@ -1,20 +1,35 @@
 /** Sends a relative's note to Steven's email. */
-import { IS_PREVIEW, WEB3FORMS_KEY, OWNER_NAME } from "./config.js";
+import { IS_PREVIEW, WEB3FORMS_KEY } from "./config.js";
 
 export const LIMITS = { name: 100, contact: 150, message: 5000 };
 
 /**
+ * Why a note couldn't be sent. `code` picks the message the form shows, in the
+ * visitor's language ("error.<code>" in src/i18n/strings.js).
+ */
+export class NoteError extends Error {
+  constructor(code) {
+    super(code);
+    this.name = "NoteError";
+    this.code = code;
+  }
+}
+
+/**
  * note: { personId?, personName?, message, name, contact }
- * Throws an Error with a readable message if it can't be sent.
+ * Throws a NoteError if it can't be sent.
+ *
+ * The email itself is always in English, because Steven is the one who reads
+ * it. The note inside is whatever the relative wrote, in their own language.
  */
 export async function sendNote(note) {
   const message = String(note.message || "").trim();
   const name = String(note.name || "").trim();
   const contact = String(note.contact || "").trim();
-  if (!message) throw new Error("Please write your note first");
-  if (!name) throw new Error("Please add your name");
-  if (message.length > LIMITS.message) throw new Error("That note is too long");
-  if (name.length > LIMITS.name || contact.length > LIMITS.contact) throw new Error("Please shorten your name or contact");
+  if (!message) throw new NoteError("message_required");
+  if (!name) throw new NoteError("name_required");
+  if (message.length > LIMITS.message) throw new NoteError("message_too_long");
+  if (name.length > LIMITS.name || contact.length > LIMITS.contact) throw new NoteError("fields_too_long");
 
   if (IS_PREVIEW) {
     // Nothing leaves the browser in the preview.
@@ -45,11 +60,11 @@ export async function sendNote(note) {
       body: JSON.stringify(body),
     });
   } catch {
-    throw new Error("Couldn't send. Please check your internet connection and try again.");
+    throw new NoteError("network");
   }
   const result = await res.json().catch(() => ({}));
   if (!res.ok || result.success === false) {
-    throw new Error(`Couldn't send just now. Please try again, or tell ${OWNER_NAME} directly.`);
+    throw new NoteError("send_failed");
   }
   return result;
 }

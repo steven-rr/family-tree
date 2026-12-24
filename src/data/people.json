@@ -7,6 +7,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Patriarch of the Rivadeneira family. Had two marriages — first to Mercedes Osorio (4 children), then to Teotista Caceres (7 children).",
+    "bioEs": "Patriarca de la familia Rivadeneira. Tuvo dos matrimonios: el primero con Mercedes Osorio (4 hijos) y el segundo con Teotista Caceres (7 hijos).",
     "photo": null
   },
   "teotista-caceres": {
@@ -17,6 +18,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Second wife of Victor Rivadeneira. Together they had seven children: Cecilia, Amaro (Mayo), Ovidio, Nino, Sulpi, Gonzalo, and Andrea.",
+    "bioEs": "Segunda esposa de Victor Rivadeneira. Juntos tuvieron siete hijos: Cecilia, Amaro (Mayo), Ovidio, Nino, Sulpi, Gonzalo y Andrea.",
     "photo": null
   },
   "xxx-osorio": {
@@ -27,6 +29,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First wife of Victor Rivadeneira. Together they had four children: Ernestina, Casimira, Pedro, and Dolores.",
+    "bioEs": "Primera esposa de Victor Rivadeneira. Juntos tuvieron cuatro hijos: Ernestina, Casimira, Pedro y Dolores.",
     "photo": null
   },
   "cecilia-rivadeneira": {
@@ -37,6 +40,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Victor Rivadeneira and Teotista Caceres. Had two children, Dante and Isolina, with an unknown partner.",
+    "bioEs": "Hija de Victor Rivadeneira y Teotista Caceres. Tuvo dos hijos, Dante e Isolina, con una pareja desconocida.",
     "photo": null
   },
   "mayo-rivadeneira": {
@@ -48,6 +52,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Teotista Caceres. Known as Mayo. Married a woman (surname Samaniego) who passed away young due to an aneurysm. Had three children: Marianella, Eliana, and Ricardo.",
+    "bioEs": "Hijo de Victor Rivadeneira y Teotista Caceres. Conocido como Mayo. Se casó con una mujer (de apellido Samaniego) que falleció joven a causa de un aneurisma. Tuvo tres hijos: Marianella, Eliana y Ricardo.",
     "photo": null
   },
   "ovidio-rivadeneira": {
@@ -58,6 +63,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Teotista Caceres. Paternal grandfather. Had two marriages — first wife (name unknown) bore Arturo and Myriam; second wife Felicia Rojas bore Jorge, Carlos Alberto (Beto), and Guillermo.",
+    "bioEs": "Hijo de Victor Rivadeneira y Teotista Caceres. Abuelo paterno. Tuvo dos matrimonios: con su primera esposa (de nombre desconocido) tuvo a Arturo y Myriam; con su segunda esposa, Felicia Rojas, tuvo a Jorge, Carlos Alberto (Beto) y Guillermo.",
     "photo": null
   },
   "nino-rivadeneira": {
@@ -68,6 +74,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Teotista Caceres. Married Dora Monge. Had children: Mary (Cape), Jorge, Victor, and Ita.",
+    "bioEs": "Hijo de Victor Rivadeneira y Teotista Caceres. Se casó con Dora Monge. Sus hijos: Mary (Cape), Jorge, Victor e Ita.",
     "photo": null
   },
   "sulpi-rivadeneira": {
@@ -78,6 +85,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Teotista Caceres.",
+    "bioEs": "Hijo de Victor Rivadeneira y Teotista Caceres.",
     "photo": null
   },
   "gonzalo-rivadeneira": {
@@ -88,6 +96,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Teotista Caceres.",
+    "bioEs": "Hijo de Victor Rivadeneira y Teotista Caceres.",
     "photo": null
   },
   "andrea-rivadeneira": {
@@ -98,6 +107,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Victor Rivadeneira and Teotista Caceres. Had three children: Rosa, Emelina, and Pepe.",
+    "bioEs": "Hija de Victor Rivadeneira y Teotista Caceres. Tuvo tres hijos: Rosa, Emelina y Pepe.",
     "photo": null
   },
   "ernestina-osorio": {
@@ -108,6 +118,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Victor Rivadeneira and Mercedes Osorio. Had six children: Isabel (Shabuka), Mercedes, Violeta, Aurelio, Manuel, and Esperanza.",
+    "bioEs": "Hija de Victor Rivadeneira y Mercedes Osorio. Tuvo seis hijos: Isabel (Shabuka), Mercedes, Violeta, Aurelio, Manuel y Esperanza.",
     "photo": null
   },
   "casamira-osorio": {
@@ -118,6 +129,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Victor Rivadeneira and Mercedes Osorio. Had two marriages — first to a man named Nevado (child: Prospero), then to a man named Cordoba (children: Lino, Santos, Fidel).",
+    "bioEs": "Hija de Victor Rivadeneira y Mercedes Osorio. Tuvo dos matrimonios: el primero con un hombre de apellido Nevado (hijo: Prospero) y el segundo con un hombre de apellido Cordoba (hijos: Lino, Santos, Fidel).",
     "photo": null
   },
   "pedro-osorio": {
@@ -128,6 +140,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Victor Rivadeneira and Mercedes Osorio. Maternal grandfather. Had two marriages — first to Maria (children: Luisa, Balvina, Rosario, Ines, Walter, Raul), then to Rosa Lizarraga Nuñez (children: Pedro Antonio, Enma, Elizabeth (Chela), Victor, and Nestor).",
+    "bioEs": "Hijo de Victor Rivadeneira y Mercedes Osorio. Abuelo materno. Tuvo dos matrimonios: el primero con Maria (hijos: Luisa, Balvina, Rosario, Ines, Walter, Raul) y el segundo con Rosa Lizarraga Nuñez (hijos: Pedro Antonio, Enma, Elizabeth (Chela), Victor y Nestor).",
     "photo": null
   },
   "dolores-osorio": {
@@ -138,6 +151,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Victor Rivadeneira and Mercedes Osorio. Had no biological children of her own, but raised Felicia.",
+    "bioEs": "Hija de Victor Rivadeneira y Mercedes Osorio. No tuvo hijos biológicos propios, pero crio a Felicia.",
     "photo": null
   },
   "unknown-cecilia-spouse": {
@@ -148,6 +162,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Cecilia Rivadeneira. Name unknown.",
+    "bioEs": "Pareja de Cecilia Rivadeneira. Nombre desconocido.",
     "photo": null
   },
   "wife-mayo": {
@@ -158,6 +173,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Wife of Amaro (Mayo) Rivadeneira. Surname Samaniego; first name unknown. Passed away young due to an aneurysm.",
+    "bioEs": "Esposa de Amaro (Mayo) Rivadeneira. De apellido Samaniego; nombre de pila desconocido. Falleció joven a causa de un aneurisma.",
     "photo": null
   },
   "first-wife-ovidio": {
@@ -168,6 +184,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First wife of Ovidio Rivadeneira. Mother of Arturo and Myriam.",
+    "bioEs": "Primera esposa de Ovidio Rivadeneira. Madre de Arturo y Myriam.",
     "photo": null
   },
   "felicia-rojas": {
@@ -178,6 +195,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Second wife of Ovidio Rivadeneira. Paternal grandmother. Mother of Jorge Sr., Carlos Alberto (Beto), and Guillermo.",
+    "bioEs": "Segunda esposa de Ovidio Rivadeneira. Abuela paterna. Madre de Jorge Sr., Carlos Alberto (Beto) y Guillermo.",
     "photo": null
   },
   "dora-monge": {
@@ -188,6 +206,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Wife of Nino Rivadeneira. Mother of Mary (Cape), Jorge, Victor, and Ita.",
+    "bioEs": "Esposa de Nino Rivadeneira. Madre de Mary (Cape), Jorge, Victor e Ita.",
     "photo": null
   },
   "unknown-andrea-spouse": {
@@ -198,6 +217,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Andrea Rivadeneira. Name unknown.",
+    "bioEs": "Pareja de Andrea Rivadeneira. Nombre desconocido.",
     "photo": null
   },
   "mr-nevado": {
@@ -208,6 +228,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First husband of Casimira Rivadeneira. Father of Prospero.",
+    "bioEs": "Primer esposo de Casimira Rivadeneira. Padre de Prospero.",
     "photo": null
   },
   "mr-cordoba": {
@@ -218,6 +239,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Second husband of Casimira Rivadeneira. Father of Lino, Santos, and Fidel.",
+    "bioEs": "Segundo esposo de Casimira Rivadeneira. Padre de Lino, Santos y Fidel.",
     "photo": null
   },
   "maria-pedro-wife1": {
@@ -228,6 +250,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First wife of Pedro Rivadeneira (maternal grandfather). Mother of Luisa, Balvina, Rosario, Ines, Walter, and Raul.",
+    "bioEs": "Primera esposa de Pedro Rivadeneira (abuelo materno). Madre de Luisa, Balvina, Rosario, Ines, Walter y Raul.",
     "photo": null
   },
   "rosa-lizarraga": {
@@ -238,6 +261,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Maternal grandmother. Had a first marriage in the jungle, then married Pedro Rivadeneira. Mother of Emnida (from first marriage), and Pedro Antonio, Enma, Elizabeth (Chela), Victor, and Nestor (with Pedro).",
+    "bioEs": "Abuela materna. Tuvo un primer matrimonio en la selva y luego se casó con Pedro Rivadeneira. Madre de Emnida (del primer matrimonio) y de Pedro Antonio, Enma, Elizabeth (Chela), Victor y Nestor (con Pedro).",
     "photo": null
   },
   "unknown-rosa-first-husband": {
@@ -248,6 +272,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Rosa Lizarraga's first husband. Lived in the jungle, far from Lima.",
+    "bioEs": "Primer esposo de Rosa Lizarraga. Vivió en la selva, lejos de Lima.",
     "photo": null
   },
   "emnida-rivadeneira": {
@@ -258,6 +283,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Rosa Lizarraga Nuñez from her first marriage.",
+    "bioEs": "Hija de Rosa Lizarraga Nuñez, de su primer matrimonio.",
     "photo": null
   },
   "unknown-ernestina-spouse": {
@@ -268,6 +294,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Ernestina Rivadeneira. Name unknown.",
+    "bioEs": "Pareja de Ernestina Rivadeneira. Nombre desconocido.",
     "photo": null
   },
   "dante": {
@@ -278,6 +305,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Cecilia Rivadeneira. Grandson of Victor Rivadeneira and Teotista Caceres.",
+    "bioEs": "Hijo de Cecilia Rivadeneira. Nieto de Victor Rivadeneira y Teotista Caceres.",
     "photo": null
   },
   "isolina": {
@@ -288,6 +316,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Cecilia Rivadeneira. Granddaughter of Victor Rivadeneira and Teotista Caceres.",
+    "bioEs": "Hija de Cecilia Rivadeneira. Nieta de Victor Rivadeneira y Teotista Caceres.",
     "photo": null
   },
   "marianella": {
@@ -298,6 +327,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Amaro (Mayo) Rivadeneira.",
+    "bioEs": "Hija de Amaro (Mayo) Rivadeneira.",
     "photo": null
   },
   "eliana": {
@@ -308,6 +338,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Amaro (Mayo) Rivadeneira.",
+    "bioEs": "Hija de Amaro (Mayo) Rivadeneira.",
     "photo": null
   },
   "ricardo": {
@@ -318,6 +349,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Amaro (Mayo) Rivadeneira.",
+    "bioEs": "Hijo de Amaro (Mayo) Rivadeneira.",
     "photo": null
   },
   "arturo-rivadeneira": {
@@ -328,6 +360,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ovidio Rivadeneira and his first wife. Half-sibling to Jorge Sr., Carlos Alberto (Beto), and Guillermo. Married Flor. Father of Cesar, Miguel, and Franklin.",
+    "bioEs": "Hijo de Ovidio Rivadeneira y su primera esposa. Medio hermano de Jorge Sr., Carlos Alberto (Beto) y Guillermo. Se casó con Flor. Padre de Cesar, Miguel y Franklin.",
     "photo": null
   },
   "myriam-rivadeneira": {
@@ -338,6 +371,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ovidio Rivadeneira and his first wife. Half-sibling to Jorge Sr., Carlos Alberto (Beto), and Guillermo. Married Jose Cayao. Mother of Veronica and Vanessa.",
+    "bioEs": "Hija de Ovidio Rivadeneira y su primera esposa. Media hermana de Jorge Sr., Carlos Alberto (Beto) y Guillermo. Se casó con Jose Cayao. Madre de Veronica y Vanessa.",
     "photo": null
   },
   "beto-rivadeneira": {
@@ -350,6 +384,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ovidio Rivadeneira and Felicia Rojas. Known as Beto. Full brother of Jorge Sr. and Guillermo. Half-sibling to Arturo and Myriam. Had no children.",
+    "bioEs": "Hijo de Ovidio Rivadeneira y Felicia Rojas. Conocido como Beto. Hermano de padre y madre de Jorge Sr. y Guillermo. Medio hermano de Arturo y Myriam. No tuvo hijos.",
     "photo": null
   },
   "guillermo-rivadeneira": {
@@ -360,6 +395,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ovidio Rivadeneira and Felicia Rojas. Full brother of Jorge Sr. and Carlos Alberto (Beto). Died young around age 10, in his brother Jorge's arms.",
+    "bioEs": "Hijo de Ovidio Rivadeneira y Felicia Rojas. Hermano de padre y madre de Jorge Sr. y Carlos Alberto (Beto). Falleció joven, alrededor de los 10 años, en brazos de su hermano Jorge.",
     "photo": null
   },
   "mary-nino": {
@@ -371,6 +407,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Nino Rivadeneira and Dora Monge. Known as Cape. Married Juan Flores. Mother of GianCarlo (Gianni) and Danny.",
+    "bioEs": "Hija de Nino Rivadeneira y Dora Monge. Conocida como Cape. Se casó con Juan Flores. Madre de GianCarlo (Gianni) y Danny.",
     "photo": null
   },
   "jorge-nino": {
@@ -381,6 +418,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Nino Rivadeneira and Dora Monge.",
+    "bioEs": "Hijo de Nino Rivadeneira y Dora Monge.",
     "photo": null
   },
   "victor-nino": {
@@ -391,6 +429,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Nino Rivadeneira and Dora Monge.",
+    "bioEs": "Hijo de Nino Rivadeneira y Dora Monge.",
     "photo": null
   },
   "ita-rivadeneira": {
@@ -401,6 +440,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Nino Rivadeneira and Dora Monge. Sister of Mary (Cape), Jorge, and Victor.",
+    "bioEs": "Hija de Nino Rivadeneira y Dora Monge. Hermana de Mary (Cape), Jorge y Victor.",
     "photo": null
   },
   "rosa-andrea": {
@@ -411,6 +451,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Andrea Rivadeneira. Married Sebastian. Mother of Carmen and Alex.",
+    "bioEs": "Hija de Andrea Rivadeneira. Se casó con Sebastian. Madre de Carmen y Alex.",
     "photo": null
   },
   "emelina": {
@@ -421,6 +462,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Andrea Rivadeneira.",
+    "bioEs": "Hija de Andrea Rivadeneira.",
     "photo": null
   },
   "pepe": {
@@ -431,6 +473,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Andrea Rivadeneira. Brother of Rosa and Emelina.",
+    "bioEs": "Hijo de Andrea Rivadeneira. Hermano de Rosa y Emelina.",
     "photo": null
   },
   "isabel-shabuka": {
@@ -442,6 +485,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ernestina Rivadeneira. Known by the nickname Shabuka.",
+    "bioEs": "Hija de Ernestina Rivadeneira. Conocida por el apodo de Shabuka.",
     "photo": null
   },
   "mercedes-ernestina": {
@@ -452,6 +496,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ernestina Rivadeneira.",
+    "bioEs": "Hija de Ernestina Rivadeneira.",
     "photo": null
   },
   "aurelio": {
@@ -462,6 +507,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ernestina Rivadeneira.",
+    "bioEs": "Hijo de Ernestina Rivadeneira.",
     "photo": null
   },
   "manuel-ernestina": {
@@ -472,6 +518,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ernestina Rivadeneira.",
+    "bioEs": "Hijo de Ernestina Rivadeneira.",
     "photo": null
   },
   "esperanza": {
@@ -482,6 +529,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ernestina Rivadeneira.",
+    "bioEs": "Hija de Ernestina Rivadeneira.",
     "photo": null
   },
   "violeta": {
@@ -492,6 +540,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ernestina Rivadeneira. Had three children: Lucrecia, Maruja, and Luis (Lucho).",
+    "bioEs": "Hija de Ernestina Rivadeneira. Tuvo tres hijos: Lucrecia, Maruja y Luis (Lucho).",
     "photo": null
   },
   "prospero-nevado": {
@@ -502,6 +551,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Casimira Rivadeneira and Mr. Nevado. Oldest child of Casimira.",
+    "bioEs": "Hijo de Casimira Rivadeneira y del Sr. Nevado. El hijo mayor de Casimira.",
     "photo": null
   },
   "lino-cordoba": {
@@ -512,6 +562,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Casimira Rivadeneira and Mr. Cordoba.",
+    "bioEs": "Hijo de Casimira Rivadeneira y del Sr. Cordoba.",
     "photo": null
   },
   "santos-cordoba": {
@@ -522,6 +573,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Casimira Rivadeneira and Mr. Cordoba.",
+    "bioEs": "Hijo de Casimira Rivadeneira y del Sr. Cordoba.",
     "photo": null
   },
   "fidel-cordoba": {
@@ -532,6 +584,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Casimira Rivadeneira and Mr. Cordoba.",
+    "bioEs": "Hijo de Casimira Rivadeneira y del Sr. Cordoba.",
     "photo": null
   },
   "lucrecia": {
@@ -542,6 +595,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Violeta. Great-granddaughter of Ernestina Rivadeneira.",
+    "bioEs": "Hija de Violeta. Bisnieta de Ernestina Rivadeneira.",
     "photo": null
   },
   "maruja": {
@@ -552,6 +606,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Violeta. Great-granddaughter of Ernestina Rivadeneira.",
+    "bioEs": "Hija de Violeta. Bisnieta de Ernestina Rivadeneira.",
     "photo": null
   },
   "luis-lucho": {
@@ -563,6 +618,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Violeta. Known by the nickname Lucho. Great-grandson of Ernestina Rivadeneira.",
+    "bioEs": "Hijo de Violeta. Conocido por el apodo de Lucho. Bisnieto de Ernestina Rivadeneira.",
     "photo": null
   },
   "unknown-violeta-spouse": {
@@ -573,6 +629,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Violeta. Father of Lucrecia, Maruja, and Luis (Lucho).",
+    "bioEs": "Pareja de Violeta. Padre de Lucrecia, Maruja y Luis (Lucho).",
     "photo": null
   },
   "luisa-rivadeneira": {
@@ -583,6 +640,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Rivadeneira (grandfather) and his first wife Maria. Half-sibling to Pedro Antonio, Enma, Elizabeth (Chela), Victor, and Nestor.",
+    "bioEs": "Hija de Pedro Rivadeneira (abuelo) y su primera esposa, Maria. Media hermana de Pedro Antonio, Enma, Elizabeth (Chela), Victor y Nestor.",
     "photo": null
   },
   "balvina-rivadeneira": {
@@ -593,6 +651,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Rivadeneira (grandfather) and his first wife Maria.",
+    "bioEs": "Hija de Pedro Rivadeneira (abuelo) y su primera esposa, Maria.",
     "photo": null
   },
   "rosario-rivadeneira": {
@@ -604,6 +663,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Rivadeneira (grandfather) and his first wife Maria. Known as Shayo.",
+    "bioEs": "Hija de Pedro Rivadeneira (abuelo) y su primera esposa, Maria. Conocida como Shayo.",
     "photo": null
   },
   "ines-rivadeneira": {
@@ -614,6 +674,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Rivadeneira (grandfather) and his first wife Maria.",
+    "bioEs": "Hija de Pedro Rivadeneira (abuelo) y su primera esposa, Maria.",
     "photo": null
   },
   "walter-rivadeneira": {
@@ -624,6 +685,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Rivadeneira (grandfather) and his first wife Maria.",
+    "bioEs": "Hijo de Pedro Rivadeneira (abuelo) y su primera esposa, Maria.",
     "photo": null
   },
   "raul-rivadeneira": {
@@ -634,6 +696,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Rivadeneira (grandfather) and his first wife Maria.",
+    "bioEs": "Hijo de Pedro Rivadeneira (abuelo) y su primera esposa, Maria.",
     "photo": null
   },
   "pedro-rivadeneira": {
@@ -646,6 +709,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Rivadeneira (grandfather) and Rosa Lizarraga Nuñez. Known as Pedroncho. Had two marriages — first to Lydia Cardenas (children: Patricia, Pedro Carlomagno, Roberto Carlos), then to Vilma Benitez (child: Rosa).",
+    "bioEs": "Hijo de Pedro Rivadeneira (abuelo) y Rosa Lizarraga Nuñez. Conocido como Pedroncho. Tuvo dos matrimonios: el primero con Lydia Cardenas (hijos: Patricia, Pedro Carlomagno, Roberto Carlos) y el segundo con Vilma Benitez (hija: Rosa).",
     "photo": null
   },
   "enma-flores": {
@@ -656,6 +720,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Mother. Daughter of Pedro Rivadeneira (grandfather) and Rosa Lizarraga Nuñez. Had two marriages. Sibling of Pedro Antonio (Pedroncho), Elizabeth (Chela), Victor, and Nestor.",
+    "bioEs": "Madre. Hija de Pedro Rivadeneira (abuelo) y Rosa Lizarraga Nuñez. Tuvo dos matrimonios. Hermana de Pedro Antonio (Pedroncho), Elizabeth (Chela), Victor y Nestor.",
     "photo": null
   },
   "chela-osorio": {
@@ -667,6 +732,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Rivadeneira (grandfather) and Rosa Lizarraga Nuñez. Known as Chela. Married a man named Cespedes. Had three children: Milagros, John, and Jose (Joselo).",
+    "bioEs": "Hija de Pedro Rivadeneira (abuelo) y Rosa Lizarraga Nuñez. Conocida como Chela. Se casó con un hombre de apellido Cespedes. Tuvo tres hijos: Milagros, John y Jose (Joselo).",
     "photo": null
   },
   "victor-osorio": {
@@ -677,6 +743,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Rivadeneira (grandfather) and Rosa Lizarraga Nuñez. Sibling of Pedro Antonio, Enma, Elizabeth (Chela), and Nestor.",
+    "bioEs": "Hijo de Pedro Rivadeneira (abuelo) y Rosa Lizarraga Nuñez. Hermano de Pedro Antonio, Enma, Elizabeth (Chela) y Nestor.",
     "photo": null
   },
   "nestor-osorio": {
@@ -687,6 +754,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Rivadeneira (grandfather) and Rosa Lizarraga Nuñez. Sibling of Pedro Antonio, Enma, Elizabeth (Chela), and Victor.",
+    "bioEs": "Hijo de Pedro Rivadeneira (abuelo) y Rosa Lizarraga Nuñez. Hermano de Pedro Antonio, Enma, Elizabeth (Chela) y Victor.",
     "photo": null
   },
   "unknown-arturo-spouse": {
@@ -697,6 +765,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Wife of Arturo Rivadeneira. Mother of Cesar, Miguel, and Franklin.",
+    "bioEs": "Esposa de Arturo Rivadeneira. Madre de Cesar, Miguel y Franklin.",
     "photo": null
   },
   "unknown-myriam-spouse": {
@@ -707,6 +776,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Husband of Myriam Rivadeneira. Father of Veronica and Vanessa.",
+    "bioEs": "Esposo de Myriam Rivadeneira. Padre de Veronica y Vanessa.",
     "photo": null
   },
   "lydia": {
@@ -717,6 +787,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First wife of Pedro Antonio (Pedroncho) Rivadeneira. Mother of Patricia, Pedro Carlomagno, and Roberto Carlos.",
+    "bioEs": "Primera esposa de Pedro Antonio (Pedroncho) Rivadeneira. Madre de Patricia, Pedro Carlomagno y Roberto Carlos.",
     "photo": null
   },
   "second-wife-pedro-r": {
@@ -727,6 +798,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Second wife of Pedro Antonio (Pedroncho) Rivadeneira. Mother of Rosa Rivadeneira.",
+    "bioEs": "Segunda esposa de Pedro Antonio (Pedroncho) Rivadeneira. Madre de Rosa Rivadeneira.",
     "photo": null
   },
   "mr-cespedes": {
@@ -737,6 +809,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Husband of Elizabeth (Chela). Father of Milagros, John, and Jose (Joselo).",
+    "bioEs": "Esposo de Elizabeth (Chela). Padre de Milagros, John y Jose (Joselo).",
     "photo": null
   },
   "sebastian": {
@@ -747,6 +820,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Husband of Rosa (daughter of Andrea Rivadeneira). Father of Carmen and Alex.",
+    "bioEs": "Esposo de Rosa (hija de Andrea Rivadeneira). Padre de Carmen y Alex.",
     "photo": null
   },
   "juan-flores": {
@@ -757,6 +831,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Husband of Mary (Cape) Rivadeneira Monge. Father of GianCarlo (Gianni) and Danny.",
+    "bioEs": "Esposo de Mary (Cape) Rivadeneira Monge. Padre de GianCarlo (Gianni) y Danny.",
     "photo": null
   },
   "jorge-rivadeneira-sr": {
@@ -768,6 +843,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Father. Known as Lucho. Son of Ovidio Rivadeneira and Felicia Rojas. Had two marriages. Full sibling to Carlos Alberto (Beto) and Guillermo. Half-sibling to Arturo and Myriam. Guillermo died young in his arms around age 10.",
+    "bioEs": "Padre. Conocido como Lucho. Hijo de Ovidio Rivadeneira y Felicia Rojas. Tuvo dos matrimonios. Hermano de padre y madre de Carlos Alberto (Beto) y Guillermo. Medio hermano de Arturo y Myriam. Guillermo falleció joven en sus brazos, alrededor de los 10 años.",
     "photo": null
   },
   "aracely-diaz": {
@@ -778,6 +854,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "First wife of Jorge (Lucho) Rivadeneira Sr. Mother of Jorge Jr. and Ivette.",
+    "bioEs": "Primera esposa de Jorge (Lucho) Rivadeneira Sr. Madre de Jorge Jr. e Ivette.",
     "photo": null
   },
   "luis-flores": {
@@ -788,6 +865,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Second husband of Enma Flores. No children from this marriage.",
+    "bioEs": "Segundo esposo de Enma Flores. Sin hijos de este matrimonio.",
     "photo": null
   },
   "cesar": {
@@ -798,6 +876,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Arturo Rivadeneira and Flor. Father of Jeremiah.",
+    "bioEs": "Hijo de Arturo Rivadeneira y Flor. Padre de Jeremiah.",
     "photo": null
   },
   "miguel": {
@@ -808,6 +887,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Arturo Rivadeneira and Flor. Father of Mia.",
+    "bioEs": "Hijo de Arturo Rivadeneira y Flor. Padre de Mia.",
     "photo": null
   },
   "franklin": {
@@ -818,6 +898,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Arturo Rivadeneira and Flor. Has two children (names unknown).",
+    "bioEs": "Hijo de Arturo Rivadeneira y Flor. Tiene dos hijos (de nombres desconocidos).",
     "photo": null
   },
   "unknown-cesar-spouse": {
@@ -828,6 +909,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Cesar Rivadeneira. Mother of Jeremiah.",
+    "bioEs": "Pareja de Cesar Rivadeneira. Madre de Jeremiah.",
     "photo": null
   },
   "unknown-miguel-spouse": {
@@ -838,6 +920,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Partner of Miguel Rivadeneira. Mother of Mia.",
+    "bioEs": "Pareja de Miguel Rivadeneira. Madre de Mia.",
     "photo": null
   },
   "veronica": {
@@ -848,6 +931,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Myriam Rivadeneira and Jose Cayao. Has one child (name unknown).",
+    "bioEs": "Hija de Myriam Rivadeneira y Jose Cayao. Tiene un hijo o una hija (de nombre desconocido).",
     "photo": null
   },
   "vanessa": {
@@ -858,6 +942,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Myriam Rivadeneira and Jose Cayao.",
+    "bioEs": "Hija de Myriam Rivadeneira y Jose Cayao.",
     "photo": null
   },
   "patricia": {
@@ -868,6 +953,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Antonio (Pedroncho) Rivadeneira and Lydia Cardenas.",
+    "bioEs": "Hija de Pedro Antonio (Pedroncho) Rivadeneira y Lydia Cardenas.",
     "photo": null
   },
   "pedro-rivadeneira-jr": {
@@ -879,6 +965,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Antonio (Pedroncho) Rivadeneira and Lydia Cardenas.",
+    "bioEs": "Hijo de Pedro Antonio (Pedroncho) Rivadeneira y Lydia Cardenas.",
     "photo": null
   },
   "roberto": {
@@ -890,6 +977,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Pedro Antonio (Pedroncho) Rivadeneira and Lydia Cardenas.",
+    "bioEs": "Hijo de Pedro Antonio (Pedroncho) Rivadeneira y Lydia Cardenas.",
     "photo": null
   },
   "rosa-rivadeneira": {
@@ -900,6 +988,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Pedro Antonio (Pedroncho) Rivadeneira and Vilma Benitez.",
+    "bioEs": "Hija de Pedro Antonio (Pedroncho) Rivadeneira y Vilma Benitez.",
     "photo": null
   },
   "milagros-cespedes": {
@@ -910,6 +999,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Elizabeth (Chela) and Mr. Cespedes.",
+    "bioEs": "Hija de Elizabeth (Chela) y del Sr. Cespedes.",
     "photo": null
   },
   "john-cespedes": {
@@ -920,6 +1010,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Elizabeth (Chela) and Mr. Cespedes.",
+    "bioEs": "Hijo de Elizabeth (Chela) y del Sr. Cespedes.",
     "photo": null
   },
   "jose-cespedes": {
@@ -931,6 +1022,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Elizabeth (Chela) and Mr. Cespedes. Known as Joselo.",
+    "bioEs": "Hijo de Elizabeth (Chela) y del Sr. Cespedes. Conocido como Joselo.",
     "photo": null
   },
   "jorge-rivadeneira-jr": {
@@ -942,6 +1034,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Jorge (Lucho) Rivadeneira Sr. and Aracely Diaz. Half-sibling to Steven and Karina.",
+    "bioEs": "Hijo de Jorge (Lucho) Rivadeneira Sr. y Aracely Diaz. Medio hermano de Steven y Karina.",
     "photo": null
   },
   "ivette-rivadeneira": {
@@ -952,6 +1045,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Jorge (Lucho) Rivadeneira Sr. and Aracely Diaz. Half-sibling to Steven and Karina. Married Randy Uetz. Mother of Gabriel and Grace.",
+    "bioEs": "Hija de Jorge (Lucho) Rivadeneira Sr. y Aracely Diaz. Media hermana de Steven y Karina. Se casó con Randy Uetz. Madre de Gabriel y Grace.",
     "photo": null
   },
   "randy-uetz": {
@@ -962,6 +1056,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Husband of Ivette Rivadeneira. Father of Gabriel and Grace.",
+    "bioEs": "Esposo de Ivette Rivadeneira. Padre de Gabriel y Grace.",
     "photo": null
   },
   "giancarlo-flores": {
@@ -973,6 +1068,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Mary (Cape) Rivadeneira Monge and Juan Flores. Known as Gianni.",
+    "bioEs": "Hijo de Mary (Cape) Rivadeneira Monge y Juan Flores. Conocido como Gianni.",
     "photo": null
   },
   "danny-flores": {
@@ -983,6 +1079,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Mary (Cape) Rivadeneira Monge and Juan Flores.",
+    "bioEs": "Hijo de Mary (Cape) Rivadeneira Monge y Juan Flores.",
     "photo": null
   },
   "carmen": {
@@ -993,6 +1090,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Rosa (Andrea's daughter) and Sebastian.",
+    "bioEs": "Hija de Rosa (la hija de Andrea) y Sebastian.",
     "photo": null
   },
   "alex": {
@@ -1003,6 +1101,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Rosa (Andrea's daughter) and Sebastian.",
+    "bioEs": "Hijo de Rosa (la hija de Andrea) y Sebastian.",
     "photo": null
   },
   "gabriel-uetz": {
@@ -1013,6 +1112,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Ivette Rivadeneira and Randy Uetz.",
+    "bioEs": "Hijo de Ivette Rivadeneira y Randy Uetz.",
     "photo": null
   },
   "grace-uetz": {
@@ -1023,6 +1123,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Ivette Rivadeneira and Randy Uetz.",
+    "bioEs": "Hija de Ivette Rivadeneira y Randy Uetz.",
     "photo": null
   },
   "jeremiah": {
@@ -1033,6 +1134,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Cesar Rivadeneira.",
+    "bioEs": "Hijo de Cesar Rivadeneira.",
     "photo": null
   },
   "mia": {
@@ -1043,6 +1145,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Miguel Rivadeneira.",
+    "bioEs": "Hija de Miguel Rivadeneira.",
     "photo": null
   },
   "steven-rivadeneira": {
@@ -1053,6 +1156,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Son of Jorge (Lucho) Rivadeneira Sr. and Enma Flores. Full sibling to Karina. Half-sibling to Jorge Jr. and Ivette.",
+    "bioEs": "Hijo de Jorge (Lucho) Rivadeneira Sr. y Enma Flores. Hermano de padre y madre de Karina. Medio hermano de Jorge Jr. e Ivette.",
     "photo": null
   },
   "karina-rivadeneira": {
@@ -1064,6 +1168,7 @@
     "birthYear": null,
     "deathYear": null,
     "bio": "Daughter of Jorge (Lucho) Rivadeneira Sr. and Enma Flores. Full sibling to Steven. Half-sibling to Jorge Jr. and Ivette.",
+    "bioEs": "Hija de Jorge (Lucho) Rivadeneira Sr. y Enma Flores. Hermana de padre y madre de Steven. Media hermana de Jorge Jr. e Ivette.",
     "photo": null
   }
 }

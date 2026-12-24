@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { getFullName } from "../data/familyData";
 import { sendNote } from "../lib/api.js";
 import { IS_PREVIEW, OWNER_NAME } from "../lib/config.js";
+import { useLanguage } from "../i18n/LanguageContext.js";
 import "./Suggestions.css";
 
 // Remember the sender between visits so relatives don't retype it.
@@ -27,12 +28,16 @@ function saveSender(sender) {
  * personId is optional; without it the note is about the tree in general.
  */
 function SuggestDialog({ personId = null, onClose }) {
-  const personName = personId ? getFullName(personId) : null;
+  const { lang, t } = useLanguage();
+  // What the visitor sees, in their language...
+  const personName = personId ? getFullName(personId, lang) : null;
+  // ...and what goes in the email to Steven, as stored in the tree.
+  const personNameForEmail = personId ? getFullName(personId) : null;
   const [message, setMessage] = useState("");
   const [sender, setSender] = useState(loadSender);
   const [about, setAbout] = useState("");
   const [sending, setSending] = useState(false);
-  const [error, setError] = useState("");
+  const [error, setError] = useState(""); // an error code, see NoteError
   const [sent, setSent] = useState(false);
   const firstField = useRef(null);
 
@@ -50,7 +55,7 @@ function SuggestDialog({ personId = null, onClose }) {
     try {
       await sendNote({
         personId,
-        personName: personName || about.trim() || null,
+        personName: personNameForEmail || about.trim() || null,
         message,
         name: sender.name,
         contact: sender.contact,
@@ -58,7 +63,7 @@ function SuggestDialog({ personId = null, onClose }) {
       saveSender(sender);
       setSent(true);
     } catch (e) {
-      setError(e.message);
+      setError(e.code || "send_failed");
     } finally {
       setSending(false);
     }
@@ -69,52 +74,52 @@ function SuggestDialog({ personId = null, onClose }) {
       <div className="dialog" role="dialog" aria-modal="true" aria-labelledby="suggest-title">
         {sent ? (
           <div className="dialog-sent">
-            <h2 id="suggest-title">Thank you!</h2>
+            <h2 id="suggest-title">{t("suggest.thanks")}</h2>
             <p>
-              {IS_PREVIEW
-                ? `This is only a preview, so nothing was sent. On the real site, ${OWNER_NAME} gets your note by email.`
-                : `${OWNER_NAME} got your note and will update the tree.`}
+              {t(IS_PREVIEW ? "suggest.sentPreview" : "suggest.sent", { owner: OWNER_NAME })}
             </p>
             <button className="btn btn-primary btn-big" onClick={onClose}>
-              Close
+              {t("suggest.close")}
             </button>
           </div>
         ) : (
           <form onSubmit={handleSubmit}>
             <h2 id="suggest-title">
-              {personName ? `Send ${OWNER_NAME} a correction about ${personName}` : `Send ${OWNER_NAME} a note`}
+              {personName
+                ? t("suggest.titlePerson", { owner: OWNER_NAME, person: personName })
+                : t("suggest.titleGeneral", { owner: OWNER_NAME })}
             </h2>
             <p className="dialog-lead">
-              Something wrong or missing? Write it in your own words.
+              {t("suggest.lead")}
             </p>
 
             {!personName && (
               <label>
-                Who is it about?
+                {t("suggest.about")}
                 <input
                   id="note-about"
                   value={about}
                   onChange={(e) => setAbout(e.target.value)}
-                  placeholder="For example: Tía Andrea"
+                  placeholder={t("suggest.aboutExample")}
                 />
               </label>
             )}
 
             <label>
-              Your note
+              {t("suggest.note")}
               <textarea
                 id="note-message"
                 ref={firstField}
                 rows={6}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="For example: She was born in 1952 in Lima, and she also had a son named Luis."
+                placeholder={t("suggest.noteExample")}
                 required
               />
             </label>
 
             <label>
-              Your name
+              {t("suggest.name")}
               <input
                 id="note-name"
                 autoComplete="name"
@@ -125,7 +130,7 @@ function SuggestDialog({ personId = null, onClose }) {
             </label>
 
             <label>
-              Your email or phone (optional, so {OWNER_NAME} can reply)
+              {t("suggest.contact", { owner: OWNER_NAME })}
               <input
                 id="note-contact"
                 autoComplete="email"
@@ -136,16 +141,16 @@ function SuggestDialog({ personId = null, onClose }) {
 
             {error && (
               <p className="form-error" role="alert">
-                {error}
+                {t(`error.${error}`, { owner: OWNER_NAME })}
               </p>
             )}
 
             <div className="dialog-actions">
               <button className="btn btn-primary btn-big" type="submit" disabled={sending}>
-                {sending ? "Sending…" : "Send"}
+                {sending ? t("suggest.sending") : t("suggest.send")}
               </button>
               <button className="btn btn-big" type="button" onClick={onClose}>
-                Cancel
+                {t("suggest.cancel")}
               </button>
             </div>
           </form>

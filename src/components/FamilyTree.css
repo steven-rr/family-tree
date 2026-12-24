@@ -926,6 +926,10 @@
     font-size: 11px;
     padding: 6px 14px;
     bottom: 60px;
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    white-space: normal;
+    text-align: center;
   }
 
   .branch-jump-buttons {

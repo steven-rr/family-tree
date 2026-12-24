@@ -8,9 +8,11 @@ import {
   getChildren,
   getPartners,
   getSiblings,
-  getUnionsForPerson,
+  getBio,
 } from "../data/familyData";
 import { SUGGESTIONS_ON, OWNER_NAME } from "../lib/config.js";
+import { useLanguage } from "../i18n/LanguageContext.js";
+import { marriageLabel } from "../i18n/language.js";
 import SuggestDialog from "./SuggestDialog.jsx";
 import "./PersonProfile.css";
 import "./Suggestions.css";
@@ -18,16 +20,17 @@ import "./Suggestions.css";
 function PersonProfile() {
   const { personId } = useParams();
   const navigate = useNavigate();
+  const { lang, t } = useLanguage();
   const person = getPerson(personId);
   const [suggesting, setSuggesting] = useState(false);
 
   if (!person) {
     return (
       <div className="profile-not-found">
-        <h2>Person not found</h2>
-        <p>No record found for &ldquo;{personId}&rdquo;</p>
+        <h2>{t("profile.notFoundTitle")}</h2>
+        <p>{t("profile.notFoundBody", { id: personId })}</p>
         <button className="profile-back-btn" onClick={() => navigate("/")}>
-          Back to Family Tree
+          {t("profile.backToTree")}
         </button>
       </div>
     );
@@ -38,6 +41,7 @@ function PersonProfile() {
   const children = getChildren(personId);
   const siblings = getSiblings(personId);
   const isMale = person.gender === "male";
+  const bio = getBio(personId, lang);
 
   return (
     <div className="profile-page">
@@ -48,31 +52,31 @@ function PersonProfile() {
         <div className="profile-hero-content">
           <div className={`profile-avatar ${isMale ? "male" : "female"}`}>
             {person.photo ? (
-              <img src={person.photo} alt={getFullName(personId)} />
+              <img src={person.photo} alt={getFullName(personId, lang)} />
             ) : (
               <span className="avatar-icon">{isMale ? "👤" : "👩"}</span>
             )}
           </div>
-          <h1 className="profile-name">{getDisplayName(personId)}</h1>
+          <h1 className="profile-name">{getDisplayName(personId, lang)}</h1>
           <div className="profile-meta">
             {person.birthYear && (
               <span className="meta-item">
-                Born {person.birthYear}
+                {t("profile.born", { year: person.birthYear })}
               </span>
             )}
             {person.deathYear && (
               <span className="meta-item">
-                Died {person.deathYear}
+                {t("profile.died", { year: person.deathYear })}
               </span>
             )}
             {!person.birthYear && !person.deathYear && (
-              <span className="meta-item meta-muted">Dates unknown</span>
+              <span className="meta-item meta-muted">{t("profile.datesUnknown")}</span>
             )}
           </div>
           {SUGGESTIONS_ON && (
             <div className="profile-suggest">
               <button className="btn btn-primary btn-big" onClick={() => setSuggesting(true)}>
-                Send {OWNER_NAME} a correction
+                {t("tree.sendCorrection", { owner: OWNER_NAME })}
               </button>
             </div>
           )}
@@ -81,7 +85,7 @@ function PersonProfile() {
 
       <div className="profile-body">
         {/* Bio Section */}
-        {person.bio && (
+        {bio && (
           <section className="profile-section">
             <h2 className="section-title">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -90,9 +94,9 @@ function PersonProfile() {
                 <line x1="16" y1="13" x2="8" y2="13" />
                 <line x1="16" y1="17" x2="8" y2="17" />
               </svg>
-              About
+              {t("profile.about")}
             </h2>
-            <p className="profile-bio">{person.bio}</p>
+            <p className="profile-bio">{bio}</p>
           </section>
         )}
 
@@ -106,7 +110,7 @@ function PersonProfile() {
                 <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
                 <path d="M16 3.13a4 4 0 0 1 0 7.75" />
               </svg>
-              Parents
+              {t("profile.parents")}
             </h2>
             <div className="person-cards">
               {parents.map((pid) => (
@@ -123,13 +127,17 @@ function PersonProfile() {
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
               </svg>
-              {partners.length === 1 ? "Spouse" : "Marriages"}
+              {partners.length > 1
+                ? t("profile.marriages")
+                : getPerson(partners[0].partnerId)?.gender === "female"
+                  ? t("profile.spouseFemale")
+                  : t("profile.spouseMale")}
             </h2>
             {partners.map((p, idx) => (
               <div key={p.unionId} className="marriage-block">
                 {partners.length > 1 && (
                   <div className="marriage-label">
-                    {idx === 0 ? "1st" : idx === 1 ? "2nd" : `${idx + 1}th`} Marriage
+                    {marriageLabel(lang, idx)}
                   </div>
                 )}
                 <div className="person-cards">
@@ -140,7 +148,7 @@ function PersonProfile() {
                 </div>
                 {p.children.length > 0 && (
                   <div className="marriage-children">
-                    <span className="children-label">Children from this marriage:</span>
+                    <span className="children-label">{t("profile.childrenFromMarriage")}</span>
                     <div className="person-cards person-cards-sm">
                       {p.children.map((cid) => (
                         <PersonCard
@@ -155,7 +163,7 @@ function PersonProfile() {
                 )}
                 {p.children.length === 0 && (
                   <div className="marriage-children">
-                    <span className="children-label children-none">No children from this marriage</span>
+                    <span className="children-label children-none">{t("profile.noChildrenFromMarriage")}</span>
                   </div>
                 )}
               </div>
@@ -173,11 +181,11 @@ function PersonProfile() {
                 <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
                 <path d="M16 3.13a4 4 0 0 1 0 7.75" />
               </svg>
-              Siblings
+              {t("profile.siblings")}
             </h2>
             {siblings.full.length > 0 && (
               <div className="sibling-group">
-                <span className="sibling-label">Full siblings</span>
+                <span className="sibling-label">{t("profile.fullSiblings")}</span>
                 <div className="person-cards person-cards-sm">
                   {siblings.full.map((sid) => (
                     <PersonCard
@@ -192,7 +200,7 @@ function PersonProfile() {
             )}
             {siblings.half.length > 0 && (
               <div className="sibling-group">
-                <span className="sibling-label">Half-siblings</span>
+                <span className="sibling-label">{t("profile.halfSiblings")}</span>
                 <div className="person-cards person-cards-sm">
                   {siblings.half.map((sid) => (
                     <PersonCard
@@ -211,7 +219,7 @@ function PersonProfile() {
         {/* All Children (if not already shown through marriages) */}
         {children.length > 0 && partners.length === 0 && (
           <section className="profile-section">
-            <h2 className="section-title">Children</h2>
+            <h2 className="section-title">{t("profile.children")}</h2>
             <div className="person-cards">
               {children.map((cid) => (
                 <PersonCard key={cid} personId={cid} onClick={() => navigate(`/person/${cid}`)} />
@@ -226,6 +234,7 @@ function PersonProfile() {
 
 /** Reusable card for displaying a family member link */
 function PersonCard({ personId, onClick, small = false }) {
+  const { lang } = useLanguage();
   const person = getPerson(personId);
   if (!person) return null;
 
@@ -238,7 +247,7 @@ function PersonCard({ personId, onClick, small = false }) {
       <span className="person-card-avatar">
         {person.photo ? <img src={person.photo} alt="" /> : isMale ? "👤" : "👩"}
       </span>
-      <span className="person-card-name">{getFullName(personId)}</span>
+      <span className="person-card-name">{getFullName(personId, lang)}</span>
       <span className="person-card-arrow">→</span>
     </button>
   );

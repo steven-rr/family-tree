@@ -1,19 +1,22 @@
 import { Routes, Route, useNavigate, useLocation } from "react-router-dom";
 import FamilyTree from "./components/FamilyTree.jsx";
 import PersonProfile from "./components/PersonProfile.jsx";
+import LanguageSwitch from "./components/LanguageSwitch.jsx";
+import { useLanguage } from "./i18n/LanguageContext.js";
 import { IS_PREVIEW, OWNER_NAME } from "./lib/config.js";
 import "./App.css";
 
 function App() {
   const navigate = useNavigate();
   const location = useLocation();
+  const { t } = useLanguage();
   const isProfile = location.pathname !== "/";
 
   return (
     <div className="app">
       {IS_PREVIEW && (
         <div className="preview-banner">
-          Preview only: notes you send here go nowhere. On the real site they go to {OWNER_NAME}&rsquo;s email.
+          {t("app.previewBanner", { owner: OWNER_NAME })}
         </div>
       )}
       <header className="app-header">
@@ -33,18 +36,20 @@ function App() {
               <circle cx="26" cy="18" r="2" fill="#a3f0c0" opacity="0.5"/>
               <circle cx="36" cy="22" r="1.5" fill="#a3f0c0" opacity="0.4"/>
             </svg>
-          <div>
-            <div className="app-title">Rivadeneira Family</div>
-            <div className="app-subtitle">Family History & Connections</div>
+          <div className="app-titles">
+            <div className="app-title">{t("app.title")}</div>
+            <div className="app-subtitle">{t("app.subtitle")}</div>
           </div>
         </div>
         <div className="app-header-right">
+          <LanguageSwitch />
           {isProfile && (
             <button className="back-btn" onClick={() => navigate("/")}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M19 12H5M12 19l-7-7 7-7" />
               </svg>
-              Family Tree
+              <span className="back-label-full">{t("app.backToTree")}</span>
+              <span className="back-label-short">{t("app.backToTreeShort")}</span>
             </button>
           )}
         </div>

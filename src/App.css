@@ -14,6 +14,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -24,6 +25,11 @@
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
+}
+
+.app-titles {
+  min-width: 0;
 }
 
 .app-logo {
@@ -37,18 +43,54 @@
   font-weight: 600;
   color: var(--text-primary);
   letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .app-subtitle {
   font-size: 12px;
   color: var(--text-muted);
   font-weight: 400;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .app-header-right {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
+}
+
+/* English / Español switch */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.lang-switch:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent-blue);
+}
+
+.lang-switch svg {
+  width: 16px;
+  height: 16px;
+  color: var(--text-secondary);
 }
 
 .back-btn {
@@ -62,7 +104,13 @@
   border-radius: var(--radius-md);
   font-size: 13px;
   font-weight: 500;
+  white-space: nowrap;
   transition: all 0.2s;
+}
+
+/* The back button says "Tree" on phones, where the header is tight. */
+.back-label-short {
+  display: none;
 }
 
 .back-btn:hover {
@@ -103,8 +151,43 @@
     height: 24px;
   }
 
+  .app-header {
+    gap: 8px;
+  }
+
+  .app-header-left {
+    gap: 8px;
+  }
+
+  .app-header-right {
+    gap: 6px;
+  }
+
   .back-btn {
-    padding: 5px 10px;
+    padding: 5px 8px;
     font-size: 12px;
+  }
+
+  .back-label-full {
+    display: none;
+  }
+
+  .back-label-short {
+    display: inline;
+  }
+
+  .lang-switch {
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+
+  .lang-switch svg {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-title {
+    font-size: 14px;
   }
 }
