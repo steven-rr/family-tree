@@ -5,26 +5,32 @@ import { IS_PREVIEW, OWNER_NAME } from "../lib/config.js";
 import { useLanguage } from "../i18n/LanguageContext.js";
 import "./Suggestions.css";
 
-// Remember the sender between visits so relatives don't retype it.
-function loadSender() {
-  try {
-    return JSON.parse(localStorage.getItem("family-tree-sender")) || { name: "", contact: "" };
-  } catch {
-    return { name: "", contact: "" };
-  }
-}
-
+// Remember the sender's name between visits so relatives don't retype it.
 function saveSender(sender) {
   try {
-    localStorage.setItem("family-tree-sender", JSON.stringify(sender));
+    localStorage.setItem("family-tree-sender", JSON.stringify({ name: sender.name }));
   } catch {
     // Not remembered: fine.
   }
 }
 
+function loadSender() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("family-tree-sender"));
+    const sender = { name: typeof saved?.name === "string" ? saved.name : "" };
+    // The older form also asked for an email or phone and kept it on this
+    // device. It is never used again, and is dropped the next time we look.
+    if (saved && "contact" in saved) saveSender(sender);
+    return sender;
+  } catch {
+    return { name: "" };
+  }
+}
+
 /**
- * A simple pop-up form: one big box for the note, the sender's name, and an
- * optional way to reach them. Sending emails it to Steven.
+ * A simple pop-up form: one big box for the note, and the sender's name.
+ * Sending emails it to Steven. It asks for nothing else, so nobody is put off
+ * sending a correction.
  * personId is optional; without it the note is about the tree in general.
  */
 function SuggestDialog({ personId = null, onClose }) {
@@ -58,7 +64,6 @@ function SuggestDialog({ personId = null, onClose }) {
         personName: personNameForEmail || about.trim() || null,
         message,
         name: sender.name,
-        contact: sender.contact,
       });
       saveSender(sender);
       setSent(true);
@@ -126,16 +131,6 @@ function SuggestDialog({ personId = null, onClose }) {
                 value={sender.name}
                 onChange={(e) => setSender({ ...sender, name: e.target.value })}
                 required
-              />
-            </label>
-
-            <label>
-              {t("suggest.contact", { owner: OWNER_NAME })}
-              <input
-                id="note-contact"
-                autoComplete="email"
-                value={sender.contact}
-                onChange={(e) => setSender({ ...sender, contact: e.target.value })}
               />
             </label>
 

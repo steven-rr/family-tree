@@ -1,8 +1,9 @@
 # "Send a correction"
 
 Every profile, and the tree view, has a "Send Steven a correction" button. It
-opens a short form (note, name, optional email or phone) and emails the note
-to Steven through [Web3Forms](https://web3forms.com) (free up to 250 a month).
+opens a short form (a note and the sender's name, nothing else) and emails the
+note to Steven through [Web3Forms](https://web3forms.com) (free up to 250 a
+month).
 Nothing on the tree changes by itself: Steven updates `src/data/people.json`
 and `unions.json` from the notes he gets.
 
