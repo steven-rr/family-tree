@@ -1,0 +1,161 @@
+/* "Send a correction" pop-up. Large text and buttons on purpose:
+   many relatives using it are older and on phones or tablets. */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(5, 7, 12, 0.72);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px 12px;
+  overflow-y: auto;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 560px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  padding: 24px;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.dialog h2 {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.dialog-lead {
+  color: var(--text-secondary);
+  margin: 0 0 18px;
+}
+
+.dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.dialog input,
+.dialog textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 18px;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 12px 14px;
+  min-height: 52px;
+}
+
+.dialog textarea {
+  resize: vertical;
+  line-height: 1.45;
+}
+
+.dialog input::placeholder,
+.dialog textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.dialog input:focus,
+.dialog textarea:focus {
+  outline: 3px solid var(--accent-blue);
+  outline-offset: 1px;
+}
+
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dialog-sent p {
+  color: var(--text-secondary);
+  margin: 8px 0 20px;
+}
+
+.btn {
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--bg-card-hover);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.btn-primary {
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--accent-blue-dim);
+}
+
+.form-error {
+  color: #ff8f8f;
+  background: rgba(255, 100, 100, 0.08);
+  border: 1px solid rgba(255, 100, 100, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  margin: 0;
+}
+
+
+.btn-big {
+  min-height: 52px;
+  padding: 12px 26px;
+  font-size: 18px;
+}
+
+
+/* Profile buttons and preview banner */
+.profile-suggest {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.preview-banner {
+  background: var(--accent-gold);
+  color: #1a1407;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.preview-banner a {
+  color: inherit;
+  font-weight: 600;
+}
+

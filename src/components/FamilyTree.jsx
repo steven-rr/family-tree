@@ -11,6 +11,8 @@ import {
   getDescendantCount,
   unions as allUnions,
 } from "../data/familyData";
+import { SUGGESTIONS_ON, OWNER_NAME } from "../lib/config.js";
+import SuggestDialog from "./SuggestDialog.jsx";
 import "./FamilyTree.css";
 
 /**
@@ -56,6 +58,7 @@ function FamilyTree() {
   const [isPanning, setIsPanning] = useState(false);
   const panStart = useRef({ x: 0, y: 0 });
   const [hoveredNode, setHoveredNode] = useState(null);
+  const [suggesting, setSuggesting] = useState(false);
 
   // Collapse state — start fully expanded so users can find themselves
   const [collapsedIds, setCollapsedIds] = useState(() => new Set());
@@ -500,6 +503,7 @@ function FamilyTree() {
   const isPathActive = ancestryPath !== null;
 
   return (
+    <>
     <div
       className="family-tree-container"
       ref={containerRef}
@@ -590,6 +594,14 @@ function FamilyTree() {
           </button>
         )}
       </div>
+
+      {SUGGESTIONS_ON && (
+        <div className="suggest-bar">
+          <button className="search-toggle suggest-toggle" onClick={() => setSuggesting(true)}>
+            Send {OWNER_NAME} a correction
+          </button>
+        </div>
+      )}
 
       {/* Zoom Controls */}
       <div className="zoom-controls">
@@ -971,6 +983,8 @@ function FamilyTree() {
         </g>
       </svg>
     </div>
+    {suggesting && <SuggestDialog onClose={() => setSuggesting(false)} />}
+    </>
   );
 }
 

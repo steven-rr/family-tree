@@ -1,15 +1,21 @@
 import { Routes, Route, useNavigate, useLocation } from "react-router-dom";
 import FamilyTree from "./components/FamilyTree.jsx";
 import PersonProfile from "./components/PersonProfile.jsx";
+import { IS_PREVIEW, OWNER_NAME } from "./lib/config.js";
 import "./App.css";
 
 function App() {
   const navigate = useNavigate();
   const location = useLocation();
-  const isProfile = location.pathname.startsWith("/person/");
+  const isProfile = location.pathname !== "/";
 
   return (
     <div className="app">
+      {IS_PREVIEW && (
+        <div className="preview-banner">
+          Preview only: notes you send here go nowhere. On the real site they go to {OWNER_NAME}&rsquo;s email.
+        </div>
+      )}
       <header className="app-header">
         <div className="app-header-left">
           <svg className="app-logo" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">

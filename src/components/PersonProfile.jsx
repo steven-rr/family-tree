@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   getPerson,
@@ -9,12 +10,16 @@ import {
   getSiblings,
   getUnionsForPerson,
 } from "../data/familyData";
+import { SUGGESTIONS_ON, OWNER_NAME } from "../lib/config.js";
+import SuggestDialog from "./SuggestDialog.jsx";
 import "./PersonProfile.css";
+import "./Suggestions.css";
 
 function PersonProfile() {
   const { personId } = useParams();
   const navigate = useNavigate();
   const person = getPerson(personId);
+  const [suggesting, setSuggesting] = useState(false);
 
   if (!person) {
     return (
@@ -36,6 +41,7 @@ function PersonProfile() {
 
   return (
     <div className="profile-page">
+      {suggesting && <SuggestDialog personId={personId} onClose={() => setSuggesting(false)} />}
       {/* Hero Section */}
       <div className={`profile-hero ${isMale ? "male" : "female"}`}>
         <div className="profile-hero-bg"></div>
@@ -63,6 +69,13 @@ function PersonProfile() {
               <span className="meta-item meta-muted">Dates unknown</span>
             )}
           </div>
+          {SUGGESTIONS_ON && (
+            <div className="profile-suggest">
+              <button className="btn btn-primary btn-big" onClick={() => setSuggesting(true)}>
+                Send {OWNER_NAME} a correction
+              </button>
+            </div>
+          )}
         </div>
       </div>
 
@@ -223,7 +236,7 @@ function PersonCard({ personId, onClick, small = false }) {
       onClick={onClick}
     >
       <span className="person-card-avatar">
-        {isMale ? "👤" : "👩"}
+        {person.photo ? <img src={person.photo} alt="" /> : isMale ? "👤" : "👩"}
       </span>
       <span className="person-card-name">{getFullName(personId)}</span>
       <span className="person-card-arrow">→</span>

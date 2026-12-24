@@ -24,7 +24,13 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      - run: npm test
       - run: npm run build
+        env:
+          # The Web3Forms access key for the "Send a correction" form, set as a
+          # repository variable (it's safe to be public). Until it's set, the
+          # buttons stay hidden.
+          VITE_WEB3FORMS_KEY: ${{ vars.WEB3FORMS_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

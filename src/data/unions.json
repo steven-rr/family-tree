@@ -1,0 +1,274 @@
+{
+  "union-victor-teotista": {
+    "id": "union-victor-teotista",
+    "partner1": "victor-rivadeneira",
+    "partner2": "teotista-caceres",
+    "children": [
+      "cecilia-rivadeneira",
+      "mayo-rivadeneira",
+      "ovidio-rivadeneira",
+      "nino-rivadeneira",
+      "sulpi-rivadeneira",
+      "gonzalo-rivadeneira",
+      "andrea-rivadeneira"
+    ]
+  },
+  "union-victor-osorio": {
+    "id": "union-victor-osorio",
+    "partner1": "victor-rivadeneira",
+    "partner2": "xxx-osorio",
+    "children": [
+      "ernestina-osorio",
+      "casamira-osorio",
+      "pedro-osorio",
+      "dolores-osorio"
+    ]
+  },
+  "union-cecilia": {
+    "id": "union-cecilia",
+    "partner1": "cecilia-rivadeneira",
+    "partner2": "unknown-cecilia-spouse",
+    "children": [
+      "dante",
+      "isolina"
+    ]
+  },
+  "union-mayo": {
+    "id": "union-mayo",
+    "partner1": "mayo-rivadeneira",
+    "partner2": "wife-mayo",
+    "children": [
+      "marianella",
+      "eliana",
+      "ricardo"
+    ]
+  },
+  "union-ovidio-first-wife": {
+    "id": "union-ovidio-first-wife",
+    "partner1": "ovidio-rivadeneira",
+    "partner2": "first-wife-ovidio",
+    "children": [
+      "arturo-rivadeneira",
+      "myriam-rivadeneira"
+    ]
+  },
+  "union-ovidio-felicia": {
+    "id": "union-ovidio-felicia",
+    "partner1": "ovidio-rivadeneira",
+    "partner2": "felicia-rojas",
+    "children": [
+      "jorge-rivadeneira-sr",
+      "beto-rivadeneira",
+      "guillermo-rivadeneira"
+    ]
+  },
+  "union-nino-dora": {
+    "id": "union-nino-dora",
+    "partner1": "nino-rivadeneira",
+    "partner2": "dora-monge",
+    "children": [
+      "mary-nino",
+      "jorge-nino",
+      "victor-nino",
+      "ita-rivadeneira"
+    ]
+  },
+  "union-andrea": {
+    "id": "union-andrea",
+    "partner1": "andrea-rivadeneira",
+    "partner2": "unknown-andrea-spouse",
+    "children": [
+      "rosa-andrea",
+      "emelina",
+      "pepe"
+    ]
+  },
+  "union-ernestina": {
+    "id": "union-ernestina",
+    "partner1": "ernestina-osorio",
+    "partner2": "unknown-ernestina-spouse",
+    "children": [
+      "isabel-shabuka",
+      "mercedes-ernestina",
+      "violeta",
+      "aurelio",
+      "manuel-ernestina",
+      "esperanza"
+    ]
+  },
+  "union-violeta": {
+    "id": "union-violeta",
+    "partner1": "violeta",
+    "partner2": "unknown-violeta-spouse",
+    "children": [
+      "lucrecia",
+      "maruja",
+      "luis-lucho"
+    ]
+  },
+  "union-casamira-nevado": {
+    "id": "union-casamira-nevado",
+    "partner1": "casamira-osorio",
+    "partner2": "mr-nevado",
+    "children": [
+      "prospero-nevado"
+    ]
+  },
+  "union-casamira-cordoba": {
+    "id": "union-casamira-cordoba",
+    "partner1": "casamira-osorio",
+    "partner2": "mr-cordoba",
+    "children": [
+      "lino-cordoba",
+      "santos-cordoba",
+      "fidel-cordoba"
+    ]
+  },
+  "union-pedro-maria": {
+    "id": "union-pedro-maria",
+    "partner1": "pedro-osorio",
+    "partner2": "maria-pedro-wife1",
+    "children": [
+      "luisa-rivadeneira",
+      "balvina-rivadeneira",
+      "rosario-rivadeneira",
+      "ines-rivadeneira",
+      "walter-rivadeneira",
+      "raul-rivadeneira"
+    ]
+  },
+  "union-rosa-first": {
+    "id": "union-rosa-first",
+    "partner1": "unknown-rosa-first-husband",
+    "partner2": "rosa-lizarraga",
+    "children": [
+      "emnida-rivadeneira"
+    ]
+  },
+  "union-pedro-rosa": {
+    "id": "union-pedro-rosa",
+    "partner1": "pedro-osorio",
+    "partner2": "rosa-lizarraga",
+    "children": [
+      "pedro-rivadeneira",
+      "enma-flores",
+      "chela-osorio",
+      "victor-osorio",
+      "nestor-osorio"
+    ]
+  },
+  "union-arturo": {
+    "id": "union-arturo",
+    "partner1": "arturo-rivadeneira",
+    "partner2": "unknown-arturo-spouse",
+    "children": [
+      "cesar",
+      "miguel",
+      "franklin"
+    ]
+  },
+  "union-myriam": {
+    "id": "union-myriam",
+    "partner1": "myriam-rivadeneira",
+    "partner2": "unknown-myriam-spouse",
+    "children": [
+      "veronica",
+      "vanessa"
+    ]
+  },
+  "union-pedro-r-lydia": {
+    "id": "union-pedro-r-lydia",
+    "partner1": "pedro-rivadeneira",
+    "partner2": "lydia",
+    "children": [
+      "patricia",
+      "pedro-rivadeneira-jr",
+      "roberto"
+    ]
+  },
+  "union-pedro-r-second": {
+    "id": "union-pedro-r-second",
+    "partner1": "pedro-rivadeneira",
+    "partner2": "second-wife-pedro-r",
+    "children": [
+      "rosa-rivadeneira"
+    ]
+  },
+  "union-chela-cespedes": {
+    "id": "union-chela-cespedes",
+    "partner1": "chela-osorio",
+    "partner2": "mr-cespedes",
+    "children": [
+      "milagros-cespedes",
+      "john-cespedes",
+      "jose-cespedes"
+    ]
+  },
+  "union-jorge-first-wife": {
+    "id": "union-jorge-first-wife",
+    "partner1": "jorge-rivadeneira-sr",
+    "partner2": "aracely-diaz",
+    "children": [
+      "jorge-rivadeneira-jr",
+      "ivette-rivadeneira"
+    ]
+  },
+  "union-jorge-enma": {
+    "id": "union-jorge-enma",
+    "partner1": "jorge-rivadeneira-sr",
+    "partner2": "enma-flores",
+    "children": [
+      "steven-rivadeneira",
+      "karina-rivadeneira"
+    ]
+  },
+  "union-ivette-randy": {
+    "id": "union-ivette-randy",
+    "partner1": "ivette-rivadeneira",
+    "partner2": "randy-uetz",
+    "children": [
+      "gabriel-uetz",
+      "grace-uetz"
+    ]
+  },
+  "union-enma-luis": {
+    "id": "union-enma-luis",
+    "partner1": "enma-flores",
+    "partner2": "luis-flores",
+    "children": []
+  },
+  "union-mary-juan": {
+    "id": "union-mary-juan",
+    "partner1": "mary-nino",
+    "partner2": "juan-flores",
+    "children": [
+      "giancarlo-flores",
+      "danny-flores"
+    ]
+  },
+  "union-rosa-andrea-sebastian": {
+    "id": "union-rosa-andrea-sebastian",
+    "partner1": "rosa-andrea",
+    "partner2": "sebastian",
+    "children": [
+      "carmen",
+      "alex"
+    ]
+  },
+  "union-cesar": {
+    "id": "union-cesar",
+    "partner1": "cesar",
+    "partner2": "unknown-cesar-spouse",
+    "children": [
+      "jeremiah"
+    ]
+  },
+  "union-miguel": {
+    "id": "union-miguel",
+    "partner1": "miguel",
+    "partner2": "unknown-miguel-spouse",
+    "children": [
+      "mia"
+    ]
+  }
+}
