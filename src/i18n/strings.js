@@ -71,7 +71,6 @@ export const STRINGS = {
     "suggest.noteExample":
       "For example: She was born in 1952 in Lima, and she also had a son named Luis.",
     "suggest.name": "Your name",
-    "suggest.contact": "Your email or phone (optional, so {owner} can reply)",
     "suggest.sending": "Sending…",
     "suggest.send": "Send",
     "suggest.cancel": "Cancel",
@@ -79,7 +78,7 @@ export const STRINGS = {
     "error.message_required": "Please write your note first",
     "error.name_required": "Please add your name",
     "error.message_too_long": "That note is too long",
-    "error.fields_too_long": "Please shorten your name or contact",
+    "error.name_too_long": "Please shorten your name",
     "error.network": "Couldn't send. Please check your internet connection and try again.",
     "error.send_failed": "Couldn't send just now. Please try again, or tell {owner} directly.",
   },
@@ -151,7 +150,6 @@ export const STRINGS = {
     "suggest.noteExample":
       "Por ejemplo: Nació en 1952 en Lima y también tuvo un hijo llamado Luis.",
     "suggest.name": "Tu nombre",
-    "suggest.contact": "Tu correo o teléfono (opcional, para que {owner} pueda responderte)",
     "suggest.sending": "Enviando…",
     "suggest.send": "Enviar",
     "suggest.cancel": "Cancelar",
@@ -159,7 +157,7 @@ export const STRINGS = {
     "error.message_required": "Primero escribe tu nota",
     "error.name_required": "Por favor, escribe tu nombre",
     "error.message_too_long": "La nota es demasiado larga",
-    "error.fields_too_long": "Por favor, acorta tu nombre o tu contacto",
+    "error.name_too_long": "Por favor, acorta tu nombre",
     "error.network": "No se pudo enviar. Revisa tu conexión a internet e inténtalo de nuevo.",
     "error.send_failed":
       "No se pudo enviar en este momento. Inténtalo de nuevo o avísale a {owner} directamente.",

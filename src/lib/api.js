@@ -1,7 +1,7 @@
 /** Sends a relative's note to Steven's email. */
 import { IS_PREVIEW, WEB3FORMS_KEY } from "./config.js";
 
-export const LIMITS = { name: 100, contact: 150, message: 5000 };
+export const LIMITS = { name: 100, message: 5000 };
 
 /**
  * Why a note couldn't be sent. `code` picks the message the form shows, in the
@@ -16,7 +16,7 @@ export class NoteError extends Error {
 }
 
 /**
- * note: { personId?, personName?, message, name, contact }
+ * note: { personId?, personName?, message, name }
  * Throws a NoteError if it can't be sent.
  *
  * The email itself is always in English, because Steven is the one who reads
@@ -25,11 +25,10 @@ export class NoteError extends Error {
 export async function sendNote(note) {
   const message = String(note.message || "").trim();
   const name = String(note.name || "").trim();
-  const contact = String(note.contact || "").trim();
   if (!message) throw new NoteError("message_required");
   if (!name) throw new NoteError("name_required");
   if (message.length > LIMITS.message) throw new NoteError("message_too_long");
-  if (name.length > LIMITS.name || contact.length > LIMITS.contact) throw new NoteError("fields_too_long");
+  if (name.length > LIMITS.name) throw new NoteError("name_too_long");
 
   if (IS_PREVIEW) {
     // Nothing leaves the browser in the preview.
@@ -45,12 +44,10 @@ export async function sendNote(note) {
     About: about,
     Message: message,
     From: name,
-    "How to reach them": contact || "Not given",
   };
   if (note.personId) {
     body["Profile link"] = `${window.location.origin}${window.location.pathname}#/person/${note.personId}`;
   }
-  if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) body.replyto = contact;
 
   let res;
   try {
